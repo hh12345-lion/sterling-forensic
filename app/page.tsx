@@ -2,6 +2,7 @@ import Link from "next/link";
 import { Button } from "@/components/ui/Button";
 import { CTASection } from "@/components/ui/CTASection";
 import { JsonLd } from "@/components/ui/JsonLd";
+import { MediaSplit } from "@/components/ui/MediaSplit";
 import { Section } from "@/components/ui/Section";
 import {
   coreExpertiseAreas,
@@ -15,7 +16,7 @@ import { homepageGraph } from "@/lib/schema";
 export const metadata = createMetadata({
   title: "Sterling Forensic | Expert Witness & Forensic Accounting UK",
   description:
-    "United Kingdom forensic accounting practice: expert witness reports, disputes, business valuations, shareholder disputes, and loss and damages quantification for solicitors across England and Wales.",
+    "United Kingdom forensic accounting practice: expert witness reports, disputes, business valuations, shareholder disputes, and loss and damages quantification for solicitors.",
   path: "/",
 });
 
@@ -28,8 +29,7 @@ export default function HomePage() {
         <div className="site-container">
           <div className="grid lg:grid-cols-[minmax(0,1.35fr)_minmax(0,0.65fr)]">
             <div className="py-16 md:py-24">
-              <p className="font-label text-accent">England &amp; Wales</p>
-              <h1 className="mt-4 font-heading text-3xl font-normal text-white md:text-4xl lg:text-5xl">
+              <h1 className="font-heading text-3xl font-normal text-white md:text-4xl lg:text-5xl">
                 Sterling Forensic
                 <span className="mt-3 block text-2xl text-white/90 md:text-3xl lg:text-4xl">
                   Expert witness · Forensic accounting · Disputes · Valuations
@@ -58,21 +58,31 @@ export default function HomePage() {
       </section>
 
       <Section>
-        <div className="section-panel">
-          <h2 className="font-heading text-2xl text-primary md:text-3xl">
-            Sterling Forensic
-          </h2>
-          <p className="mt-6 max-w-3xl text-lg leading-relaxed text-body">
-            Sterling Forensic is an independent United Kingdom forensic
-            accounting practice providing expert witness reports and financial
-            investigation services across commercial disputes, shareholder
-            disputes, business valuations, loss and damages quantification,
-            family proceedings, insolvency, construction quantum, and criminal
-            matters. We work with solicitors, barristers, businesses, and
-            insurers who need forensic accounting expertise they can rely on,
-            from preliminary assessment to courtroom testimony.
-          </p>
-        </div>
+        <MediaSplit
+          src="/images/site/annotated-figures.webp"
+          alt="Annotated financial schedules on a desk with a calculator and reading glasses"
+          inset={{
+            src: "/images/site/historic-ledger.webp",
+            alt: "Aged handwritten ledger pages on green baize",
+          }}
+          caption="Every figure traced to its source"
+        >
+          <div className="section-panel">
+            <h2 className="font-heading text-2xl text-primary md:text-3xl">
+              Sterling Forensic
+            </h2>
+            <p className="mt-6 max-w-3xl text-lg leading-relaxed text-body">
+              Sterling Forensic is an independent United Kingdom forensic
+              accounting practice providing expert witness reports and financial
+              investigation services across commercial disputes, shareholder
+              disputes, business valuations, loss and damages quantification,
+              family proceedings, insolvency, construction quantum, and criminal
+              matters. We work with solicitors, barristers, businesses, and
+              insurers who need forensic accounting expertise they can rely on,
+              from preliminary assessment to courtroom testimony.
+            </p>
+          </div>
+        </MediaSplit>
       </Section>
 
       <Section alt>
@@ -81,10 +91,11 @@ export default function HomePage() {
         </h2>
         <p className="mt-6 max-w-3xl text-lg leading-relaxed text-body">
           Our practice covers the full range of forensic accounting work
-          required in United Kingdom litigation and investigation: expert witness
-          evidence, dispute analysis, valuations, shareholder fair value, and
-          quantification of loss and damages. Every instruction is accepted and
-          led by a senior forensic accountant with direct court experience.
+          required in United Kingdom litigation and investigation: expert
+          witness evidence, dispute analysis, valuations, shareholder fair
+          value, and quantification of loss and damages. Every instruction is
+          accepted and led by a senior forensic accountant with direct court
+          experience.
         </p>
         <div className="mt-10 grid gap-5 sm:grid-cols-2 lg:grid-cols-3">
           {coreExpertiseAreas.map((area) => (
@@ -103,16 +114,23 @@ export default function HomePage() {
       </Section>
 
       <Section>
-        <div className="section-panel">
-          <h2 className="font-heading text-2xl text-primary md:text-3xl">
-            {ukPracticeContent.heading}
-          </h2>
-          <div className="mt-6 max-w-3xl space-y-4 text-lg leading-relaxed text-body">
-            {ukPracticeContent.paragraphs.map((paragraph) => (
-              <p key={paragraph.slice(0, 48)}>{paragraph}</p>
-            ))}
+        <MediaSplit
+          src="/images/site/royal-courts-of-justice.webp"
+          alt="The Royal Courts of Justice on the Strand, London"
+          caption="Evidence prepared for the court"
+          reverse
+        >
+          <div className="section-panel">
+            <h2 className="font-heading text-2xl text-primary md:text-3xl">
+              {ukPracticeContent.heading}
+            </h2>
+            <div className="mt-6 max-w-3xl space-y-4 text-lg leading-relaxed text-body">
+              {ukPracticeContent.paragraphs.map((paragraph) => (
+                <p key={paragraph.slice(0, 48)}>{paragraph}</p>
+              ))}
+            </div>
           </div>
-        </div>
+        </MediaSplit>
       </Section>
 
       <Section alt>

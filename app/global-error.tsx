@@ -16,7 +16,7 @@ export default function GlobalError({
           </h1>
           <p className="mt-4 text-sm">
             The page could not be loaded. This can happen after a dev server
-            restart — try again or restart with a clean cache.
+            restart. Try again or restart with a clean cache.
           </p>
           {process.env.NODE_ENV === "development" && error.message ? (
             <p className="mt-4 break-words text-xs text-highlight">

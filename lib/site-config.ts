@@ -6,26 +6,26 @@ export const SITE_URL =
 export const SITE_NAME = "Sterling Forensic";
 
 export const SITE_TAGLINE =
-  "Forensic accounting & expert witness evidence for England and Wales";
+  "Expert witness · Forensic accounting · Disputes · Valuations";
 
 export const SITE_EMAIL = "cases@sterlingforensic.co.uk";
 
 export const LINKEDIN_URL =
   "https://www.linkedin.com/company/sterling-forensic";
 
-export const DEFAULT_OG_IMAGE = "/opengraph-image";
+export const DEFAULT_OG_IMAGE = "/brand/og-image.png";
 
 export const COLORS = {
-  primary: "#0B3D2E",
-  primaryDark: "#072820",
-  accent: "#C4A962",
+  primary: "#0E3529",
+  primaryDark: "#0A2A20",
+  accent: "#BB9F5E",
   accentMuted: "#E8DCC0",
-  highlight: "#1B4965",
+  highlight: "#1A3F58",
   highlightHover: "#143654",
-  background: "#FAFAF7",
+  background: "#F9F9F6",
   sectionAlt: "#F5F1EA",
   border: "#D4CFC4",
-  heading: "#0B3D2E",
+  heading: "#0E3529",
   body: "#3A3A3A",
 } as const;
 

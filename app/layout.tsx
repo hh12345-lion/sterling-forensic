@@ -1,5 +1,5 @@
 import type { Metadata } from "next";
-import { Fraunces, Work_Sans } from "next/font/google";
+import { Andada_Pro, Work_Sans } from "next/font/google";
 import { Header } from "@/components/layout/Header";
 import { Footer } from "@/components/layout/Footer";
 import { ConsentModeScript } from "@/components/cookie-consent/ConsentModeScript";
@@ -10,9 +10,9 @@ import "./globals.css";
 
 export const dynamic = "force-dynamic";
 
-const fraunces = Fraunces({
+const andadaPro = Andada_Pro({
   subsets: ["latin"],
-  variable: "--font-fraunces",
+  variable: "--font-andada-pro",
   display: "swap",
 });
 
@@ -29,7 +29,7 @@ export const metadata: Metadata = {
     template: `%s | ${SITE_NAME}`,
   },
   description:
-    "Sterling Forensic is a United Kingdom boutique forensic accounting practice providing expert witness reports, disputes, valuations, shareholder disputes, and loss and damages quantification across England and Wales.",
+    "Sterling Forensic is a United Kingdom boutique forensic accounting practice providing expert witness reports, disputes, valuations, shareholder disputes, and loss and damages quantification.",
   verification: {
     google: process.env.GOOGLE_SITE_VERIFICATION,
     other: process.env.BING_SITE_VERIFICATION
@@ -47,7 +47,7 @@ export default function RootLayout({
     <html
       lang="en-GB"
       data-scroll-behavior="smooth"
-      className={`${fraunces.variable} ${workSans.variable} h-full overflow-x-hidden`}
+      className={`${andadaPro.variable} ${workSans.variable} h-full overflow-x-hidden`}
     >
       <head>
         <ConsentModeScript />

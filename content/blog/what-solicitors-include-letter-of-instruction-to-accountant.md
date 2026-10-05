@@ -1,6 +1,6 @@
 ---
 title: "What Solicitors Should Include in a Letter of Instruction to a Forensic Accountant"
-description: "A practical guide for solicitors on what to include in a letter of instruction to a forensic accountant — background, questions, records, scope, deadlines and deliverables."
+description: "A practical guide for solicitors on what to include in a letter of instruction to a forensic accountant: background, questions, records, scope, deadlines and deliverables."
 date: "2026-09-22"
 updated: "2026-09-22"
 image: "/images/blog/what-solicitors-include-letter-of-instruction-to-accountant.webp"

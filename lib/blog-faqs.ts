@@ -4,7 +4,7 @@ export const BLOG_INDEX_FAQS: BlogFaq[] = [
   {
     question: "What does the Sterling Forensic blog cover?",
     answer:
-      "Articles for solicitors on instructing forensic accountants, expert witness practice, letters of instruction, and related financial dispute topics across England and Wales.",
+      "Articles for solicitors on instructing forensic accountants, expert witness practice, letters of instruction, and related financial dispute topics.",
   },
   {
     question: "Is blog content legal or accounting advice?",
@@ -77,11 +77,11 @@ export function getBlogFaqs(slug?: string): {
   if (slug && BLOG_POST_FAQS[slug]) {
     return {
       faqs: BLOG_POST_FAQS[slug],
-      heading: "Frequently asked questions — this article",
+      heading: "Frequently asked questions: this article",
     };
   }
   return {
     faqs: BLOG_INDEX_FAQS,
-    heading: "Frequently asked questions — blog",
+    heading: "Frequently asked questions: blog",
   };
 }

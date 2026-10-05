@@ -14,14 +14,14 @@ export const services: Service[] = [
     title: "Forensic Accounting",
     metaTitle: "Forensic Accounting UK | Sterling Forensic",
     metaDescription:
-      "Independent forensic accounting for UK disputes and investigations: financial record analysis, fraud investigation, loss quantification, and expert witness support in England and Wales.",
+      "Independent forensic accounting for UK disputes and investigations: financial record analysis, fraud investigation, loss quantification, and expert witness support.",
     shortDescription:
       "Independent forensic accounting analysis for UK litigation, disputes, and investigations.",
     sections: [
       {
         heading: "Forensic Accounting Services",
         content: [
-          "Sterling Forensic provides independent forensic accounting services for solicitors, businesses, and insurers across England and Wales. Forensic accounting applies accounting, auditing, and investigative skills to disputes and investigations where financial evidence is required — from preliminary case assessment to CPR Part 35 expert witness reports.",
+          "Sterling Forensic provides independent forensic accounting services for solicitors, businesses, and insurers. Forensic accounting applies accounting, auditing, and investigative skills to disputes and investigations where financial evidence is required, from preliminary case assessment to CPR Part 35 expert witness reports.",
           "Our forensic accounting work spans commercial disputes, shareholder oppression claims, business valuations, loss and damages quantification, fraud investigation, construction quantum, family financial remedy, insolvency, and regulatory proceedings. Every instruction is led by a senior forensic accountant with direct court experience.",
         ],
       },
@@ -50,7 +50,7 @@ export const services: Service[] = [
       {
         question: "What is the difference between forensic accounting and audit?",
         answer:
-          "An audit provides an opinion on whether financial statements present a true and fair view. Forensic accounting applies accounting expertise to specific disputed financial issues — quantifying loss, valuing businesses, investigating fraud, and preparing expert witness evidence for court proceedings under CPR Part 35.",
+          "An audit provides an opinion on whether financial statements present a true and fair view. Forensic accounting applies accounting expertise to specific disputed financial issues: quantifying loss, valuing businesses, investigating fraud, and preparing expert witness evidence for court proceedings under CPR Part 35.",
       },
       {
         question: "Does Sterling Forensic provide forensic accounting for shareholder disputes?",
@@ -84,7 +84,7 @@ export const services: Service[] = [
         heading: "Expert Witness in Disputes and Valuations",
         content: [
           "Sterling Forensic expert witnesses are instructed across the full range of forensic accounting disputes: commercial litigation, shareholder oppression proceedings, business valuation in financial remedy, loss and damages quantification, construction quantum, fraud and asset tracing, insolvency, and regulatory enforcement.",
-          "Our expert evidence addresses the financial questions that determine outcome — fair value in shareholder disputes, maintainable earnings in business valuations, but-for loss in contractual claims, and overhead recovery in construction disputes.",
+          "Our expert evidence addresses the financial questions that determine outcome: fair value in shareholder disputes, maintainable earnings in business valuations, but-for loss in contractual claims, and overhead recovery in construction disputes.",
         ],
       },
       {
@@ -124,7 +124,7 @@ export const services: Service[] = [
       {
         question: "Does Sterling Forensic quantify loss and damages as an expert witness?",
         answer:
-          "Yes. Loss and damages quantification — including loss of profits, consequential loss, and business interruption — is a core expert witness instruction. We prepare CPR Part 35 reports establishing a but-for baseline and applying appropriate methodology.",
+          "Yes. Loss and damages quantification, including loss of profits, consequential loss, and business interruption, is a core expert witness instruction. We prepare CPR Part 35 reports establishing a but-for baseline and applying appropriate methodology.",
       },
     ],
   },
@@ -327,14 +327,14 @@ export const services: Service[] = [
     title: "Loss & Damages Quantification",
     metaTitle: "Loss and Damages Quantification UK | Sterling Forensic",
     metaDescription:
-      "Quantification of loss and damages, loss of profits, and consequential loss for commercial and contractual disputes in England and Wales.",
+      "Quantification of loss and damages, loss of profits, and consequential loss for commercial and contractual disputes.",
     shortDescription:
       "Loss and damages, loss of profits, and consequential loss quantification for UK commercial disputes.",
     sections: [
       {
         heading: "Loss & Damages Quantification",
         content: [
-          "Sterling Forensic quantifies loss and damages in commercial and contractual disputes across England and Wales, including loss of profits, loss of opportunity, consequential loss, and business interruption. Our analysis establishes a robust but-for baseline and applies appropriate methodology to the specific facts.",
+          "Sterling Forensic quantifies loss and damages in commercial and contractual disputes, including loss of profits, loss of opportunity, consequential loss, and business interruption. Our analysis establishes a robust but-for baseline and applies appropriate methodology to the specific facts.",
           "We provide CPR Part 35 expert witness reports for breach of contract claims, warranty disputes, supply agreement breaches, shareholder disputes, and franchise termination claims.",
         ],
       },
@@ -342,7 +342,7 @@ export const services: Service[] = [
         heading: "Loss and Damages in Disputes",
         content: [
           "Loss and damages quantification sits at the heart of most commercial disputes. Sterling Forensic establishes what the claimant's financial position would have been but for the breach, applies appropriate loss of profits or consequential loss methodology, and prepares expert evidence suitable for trial.",
-          "Our loss quantification work supports breach of contract claims, warranty and indemnity disputes, supply agreement breaches, shareholder claims, franchise termination, business interruption, and construction quantum proceedings across England and Wales.",
+          "Our loss quantification work supports breach of contract claims, warranty and indemnity disputes, supply agreement breaches, shareholder claims, franchise termination, business interruption, and construction quantum proceedings.",
         ],
       },
       {

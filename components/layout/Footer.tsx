@@ -1,5 +1,6 @@
 "use client";
 
+import Image from "next/image";
 import Link from "next/link";
 import { footerNav } from "@/lib/content/navigation";
 import { SITE_EMAIL, SITE_NAME, SITE_URL } from "@/lib/site-config";
@@ -17,26 +18,39 @@ export function Footer() {
 
   return (
     <footer className="mt-auto">
-      {/* Registry panel — tag cloud + narrative, not columns or numbered index */}
+      {/* Registry panel: tag cloud + narrative */}
       <div className="relative overflow-hidden bg-primary text-white">
-        <div
-          className="footer-watermark absolute -right-4 bottom-0 select-none"
+        <Image
+          src="/brand/logomark.svg"
+          alt=""
+          width={541}
+          height={540}
           aria-hidden="true"
-        >
-          SF
-        </div>
+          className="footer-watermark absolute -right-10 -bottom-12 brightness-0 invert"
+        />
 
         <div className="site-container relative py-14 lg:py-16">
           <div className="grid gap-10 lg:grid-cols-[minmax(0,1.1fr)_minmax(0,0.9fr)] lg:items-end">
             <div>
-              <p className="font-label text-accent">Sterling Forensic</p>
-              <p className="mt-4 max-w-md font-heading text-2xl leading-snug text-white md:text-3xl">
+              <Link
+                href="/"
+                className="inline-block focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent focus-visible:ring-offset-4 focus-visible:ring-offset-primary"
+              >
+                <Image
+                  src="/brand/logo-white.svg"
+                  alt={SITE_NAME}
+                  width={966}
+                  height={407}
+                  className="h-auto w-56 sm:w-64"
+                />
+              </Link>
+              <p className="mt-8 max-w-md font-heading text-2xl leading-snug text-white md:text-3xl">
                 Financial evidence that holds under cross-examination.
               </p>
               <p className="mt-5 max-w-lg text-sm leading-relaxed text-white/75">
                 Independent forensic accounting and expert witness work for
-                solicitors, businesses, and insurers across England and Wales.
-                United Kingdom practice only.
+                solicitors, businesses, and insurers. United Kingdom practice
+                only.
               </p>
               <a
                 href={`mailto:${SITE_EMAIL}`}
@@ -71,12 +85,11 @@ export function Footer() {
         </div>
       </div>
 
-      {/* Legal ledger — single parchment strip, not a second dark bar */}
+      {/* Legal ledger: single parchment strip */}
       <div className="border-t-4 border-accent bg-section-alt">
         <div className="site-container flex flex-col gap-4 py-5 sm:flex-row sm:items-center sm:justify-between">
           <p className="text-xs text-body/70">
-            © {year} {SITE_NAME} · {SITE_URL.replace("https://", "")} · England
-            and Wales
+            © {year} {SITE_NAME} · {SITE_URL.replace("https://", "")}
           </p>
           <nav
             aria-label="Legal"

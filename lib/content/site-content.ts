@@ -107,7 +107,7 @@ export const faqItems = [
   {
     question: "What forensic accounting services does Sterling Forensic provide?",
     answer:
-      "We provide forensic accounting across expert witness reporting, commercial disputes, business valuations, shareholder fair value analysis, loss and damages quantification, fraud investigation, asset tracing, construction quantum, family financial remedy, insolvency, and regulatory proceedings — all for matters in England and Wales.",
+      "We provide forensic accounting across expert witness reporting, commercial disputes, business valuations, shareholder fair value analysis, loss and damages quantification, fraud investigation, asset tracing, construction quantum, family financial remedy, insolvency, and regulatory proceedings.",
   },
   {
     question: "Does Sterling Forensic provide business valuations for disputes?",
@@ -170,7 +170,7 @@ export const ukPracticeContent = {
   heading: "A United Kingdom Practice",
   paragraphs: [
     "Sterling Forensic is a United Kingdom forensic accounting practice. We accept instructions exclusively in matters governed by the law of England and Wales, and our expert witness reports are prepared for UK courts, tribunals, and arbitral proceedings seated in this jurisdiction.",
-    "Our work follows the Civil Procedure Rules (CPR Part 35), Family Procedure Rules (FPR Part 25), and Criminal Procedure Rules (CrPR Part 33). We provide evidence in the High Court, Technology and Construction Court, County Court, Family Court, Crown Court, and in adjudication and arbitration proceedings across England and Wales. We do not accept instructions for proceedings outside the United Kingdom.",
+    "Our work follows the Civil Procedure Rules (CPR Part 35), Family Procedure Rules (FPR Part 25), and Criminal Procedure Rules (CrPR Part 33). We provide evidence in the High Court, Technology and Construction Court, County Court, Family Court, Crown Court, and in adjudication and arbitration proceedings. We do not accept instructions for proceedings outside the United Kingdom.",
   ],
 };
 
@@ -178,7 +178,7 @@ export const coreExpertiseAreas = [
   {
     title: "Expert Witness",
     description:
-      "CPR Part 35, FPR Part 25, and CrPR Part 33 compliant expert witness reports and oral evidence for civil, family, and criminal proceedings in England and Wales.",
+      "CPR Part 35, FPR Part 25, and CrPR Part 33 compliant expert witness reports and oral evidence for civil, family, and criminal proceedings.",
     href: "/services/expert-witness",
   },
   {
@@ -238,7 +238,7 @@ export const servicesOverview = [
   {
     title: "Loss & Damages Quantification",
     description:
-      "Loss of profits, consequential loss, and damages quantification for breach of contract and commercial disputes in England and Wales.",
+      "Loss of profits, consequential loss, and damages quantification for breach of contract and commercial disputes.",
     href: "/services/loss-quantification",
     id: "loss-quantification",
   },

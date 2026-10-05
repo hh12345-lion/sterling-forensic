@@ -1,5 +1,6 @@
 "use client";
 
+import Image from "next/image";
 import Link from "next/link";
 import { useState } from "react";
 import { mainNavItems, mobileNavGroups } from "@/lib/content/navigation";
@@ -11,23 +12,25 @@ export function Header() {
 
   return (
     <header className="sticky top-0 z-50">
-      {/* Masthead — wordmark only, no badge, no utility strip */}
+      {/* Masthead: brand lockup only, no utility strip */}
       <div className="header-masthead">
-        <div className="site-container flex items-end justify-between gap-6 py-5 md:py-6">
+        <div className="site-container flex items-center justify-between gap-6 py-4 md:py-5">
           <Link
             href="/"
             className="group min-w-0 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary focus-visible:ring-offset-2"
           >
-            <span className="block font-heading text-2xl leading-none text-primary md:text-[1.75rem] lg:text-4xl">
-              {SITE_NAME}
-            </span>
+            <Image
+              src="/brand/logo-horizontal.svg"
+              alt={SITE_NAME}
+              width={826}
+              height={120}
+              priority
+              className="h-9 w-auto sm:h-11 lg:h-[3.25rem]"
+            />
             <span
-              className="mt-2 block h-0.5 w-12 bg-accent transition-all group-hover:w-20"
+              className="mt-2.5 block h-0.5 w-12 bg-accent transition-all group-hover:w-20"
               aria-hidden="true"
             />
-            <span className="mt-2 block max-w-xs text-xs leading-relaxed text-body/80 sm:text-sm">
-              Forensic accounting &amp; expert witness · England &amp; Wales
-            </span>
           </Link>
 
           <div className="hidden shrink-0 text-right sm:block">
@@ -42,7 +45,7 @@ export function Header() {
         </div>
       </div>
 
-      {/* Segmented nav rail — not inline bar, not boxed table, not dark utility row */}
+      {/* Segmented nav rail */}
       <div className="header-nav-rail border-b border-border">
         <div className="site-container hidden xl:block">
           <div className="flex items-stretch divide-x divide-accent/35">
@@ -107,7 +110,7 @@ export function Header() {
         </div>
       </div>
 
-      {/* Mobile panel — drops down, not side drawer */}
+      {/* Mobile panel: drops down, not a side drawer */}
       {mobileOpen && (
         <nav
           id="mobile-nav-panel"

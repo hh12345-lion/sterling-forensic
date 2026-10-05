@@ -2,6 +2,7 @@ import Link from "next/link";
 import { PageHero } from "@/components/layout/PageHero";
 import { CTASection } from "@/components/ui/CTASection";
 import { JsonLd } from "@/components/ui/JsonLd";
+import { MediaSplit } from "@/components/ui/MediaSplit";
 import { Section } from "@/components/ui/Section";
 import { practiceAreas } from "@/lib/content/practice-areas";
 import { ukPracticeContent } from "@/lib/content/site-content";
@@ -11,7 +12,7 @@ import { breadcrumbSchema } from "@/lib/schema";
 export const metadata = createMetadata({
   title: "Practice Areas | Sterling Forensic UK Forensic Accounting",
   description:
-    "Forensic accounting practice areas in England and Wales: commercial disputes, shareholder disputes, valuations, construction quantum, family, insolvency, and regulatory matters.",
+    "Forensic accounting practice areas: commercial disputes, shareholder disputes, valuations, construction quantum, family, insolvency, and regulatory matters.",
   path: "/practice-areas",
 });
 
@@ -27,7 +28,7 @@ export default function PracticeAreasPage() {
 
       <PageHero
         title="Practice Areas"
-        subtitle="Forensic accounting expertise for disputes across England and Wales: commercial litigation, shareholder disputes, valuations, construction quantum, family, insolvency, and regulatory proceedings."
+        subtitle="Forensic accounting expertise for disputes: commercial litigation, shareholder disputes, valuations, construction quantum, family, insolvency, and regulatory proceedings."
         breadcrumbs={[
           { label: "Home", href: "/" },
           { label: "Practice Areas" },
@@ -35,14 +36,19 @@ export default function PracticeAreasPage() {
       />
 
       <Section>
-        <p className="max-w-3xl text-lg text-body">
-          Sterling Forensic provides forensic accounting expert evidence across
-          the dispute types most commonly requiring financial analysis in UK
-          proceedings. Our work spans commercial and shareholder disputes,
-          business valuations, loss and damages quantification, construction
-          quantum, family financial remedy, fraud, insolvency, personal injury,
-          and regulatory enforcement.
-        </p>
+        <MediaSplit
+          src="/images/site/document-bundles.webp"
+          alt="Stacks of tabbed document bundles awaiting review"
+        >
+          <p className="max-w-3xl text-lg text-body">
+            Sterling Forensic provides forensic accounting expert evidence
+            across the dispute types most commonly requiring financial analysis
+            in UK proceedings. Our work spans commercial and shareholder
+            disputes, business valuations, loss and damages quantification,
+            construction quantum, family financial remedy, fraud, insolvency,
+            personal injury, and regulatory enforcement.
+          </p>
+        </MediaSplit>
         <div className="mt-10 grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
           {practiceAreas.map((area) => (
             <Link

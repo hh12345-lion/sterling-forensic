@@ -16,7 +16,7 @@ export const dynamic = "force-dynamic";
 export const metadata = createMetadata({
   title: "Blog | Sterling Forensic",
   description:
-    "Practical notes for solicitors on instructing forensic accountants, letters of instruction, expert evidence and financial disputes in England and Wales.",
+    "Practical notes for solicitors on instructing forensic accountants, letters of instruction, expert evidence and financial disputes.",
   path: "/blog",
 });
 

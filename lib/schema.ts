@@ -69,7 +69,7 @@ export function organizationSchema() {
     name: SITE_NAME,
     url: SITE_URL,
     email: SITE_EMAIL,
-    logo: `${SITE_URL}/icon`,
+    logo: `${SITE_URL}/brand/logo.png`,
     address: {
       "@type": "PostalAddress",
       addressCountry: "GB",
@@ -139,7 +139,7 @@ export function homepageGraph() {
         url: SITE_URL,
         name: SITE_NAME,
         description:
-          "United Kingdom forensic accounting practice providing expert witness reports, forensic accounting, disputes, valuations, shareholder disputes, and loss and damages quantification across England and Wales.",
+          "United Kingdom forensic accounting practice providing expert witness reports, forensic accounting, disputes, valuations, shareholder disputes, and loss and damages quantification.",
         inLanguage: "en-GB",
         publisher: { "@id": `${SITE_URL}/#organization` },
       },
@@ -149,7 +149,7 @@ export function homepageGraph() {
         name: SITE_NAME,
         url: SITE_URL,
         email: SITE_EMAIL,
-        logo: `${SITE_URL}/icon`,
+        logo: `${SITE_URL}/brand/logo.png`,
         address: {
           "@type": "PostalAddress",
           addressCountry: "GB",
@@ -182,7 +182,7 @@ export function servicesGraph() {
       slug: "forensic-accounting",
       name: "Forensic Accounting",
       description:
-        "Independent forensic accounting for UK disputes and investigations in England and Wales.",
+        "Independent forensic accounting for UK disputes and investigations.",
     },
     {
       slug: "expert-witness",

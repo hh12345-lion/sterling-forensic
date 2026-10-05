@@ -1,6 +1,6 @@
 ---
 title: "How Forensic Accountants Analyse Financial Evidence When Records Are Incomplete"
-description: "How forensic accountants analyse financial evidence when records are incomplete—establishing gaps, using alternative sources, reconstructing figures, and documenting limitations."
+description: "How forensic accountants analyse financial evidence when records are incomplete: establishing gaps, using alternative sources, reconstructing figures, and documenting limitations."
 date: "2026-10-01"
 updated: "2026-10-01"
 image: "/images/blog/how-forensic-accountants-analyse-evidence-records-incomplete.webp"
@@ -11,7 +11,7 @@ Financial records are not always complete in a dispute or investigation. Documen
 
 Incomplete records do not necessarily prevent financial analysis, but they can affect the scope, methodology and level of certainty that can be attached to the conclusions. A forensic accountant may need to identify what information is available, establish the limitations of the evidence and consider whether other records can provide relevant support.
 
-This article explains how a forensic accountant may approach financial evidence when records are incomplete, with particular relevance to solicitors and legal professionals involved in disputes in England and Wales.
+This article explains how a forensic accountant may approach financial evidence when records are incomplete, with particular relevance to solicitors and legal professionals involved in disputes.
 
 ## Why Financial Records May Be Incomplete
 

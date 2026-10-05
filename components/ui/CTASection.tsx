@@ -10,7 +10,7 @@ export function CTASection({
   description = "Get in touch to discuss your forensic accounting instruction. We aim to respond within one working day.",
 }: CTASectionProps) {
   return (
-    <section className="border-y border-border bg-primary">
+    <section className="monogram-pattern border-y border-border">
       <div className="site-container py-14 md:py-16">
         <div className="grid items-center gap-8 lg:grid-cols-[minmax(0,1fr)_auto] lg:gap-12">
           <div className="section-panel border-accent">

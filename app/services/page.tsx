@@ -2,6 +2,7 @@ import Link from "next/link";
 import { PageHero } from "@/components/layout/PageHero";
 import { CTASection } from "@/components/ui/CTASection";
 import { JsonLd } from "@/components/ui/JsonLd";
+import { MediaSplit } from "@/components/ui/MediaSplit";
 import { Section } from "@/components/ui/Section";
 import {
   coreExpertiseAreas,
@@ -14,7 +15,7 @@ import { breadcrumbSchema, servicesGraph } from "@/lib/schema";
 export const metadata = createMetadata({
   title: "Forensic Accounting Services | Sterling Forensic UK",
   description:
-    "UK forensic accounting services: expert witness reports, disputes, valuations, shareholder disputes, and loss and damages quantification for solicitors in England and Wales.",
+    "UK forensic accounting services: expert witness reports, disputes, valuations, shareholder disputes, and loss and damages quantification for solicitors.",
   path: "/services",
 });
 
@@ -31,22 +32,24 @@ export default function ServicesPage() {
 
       <PageHero
         title="Forensic Accounting Services"
-        subtitle="Expert witness, disputes, valuations, shareholder disputes, and loss and damages quantification for solicitors, businesses, and insurers across England and Wales."
-        breadcrumbs={[
-          { label: "Home", href: "/" },
-          { label: "Services" },
-        ]}
+        subtitle="Expert witness, disputes, valuations, shareholder disputes, and loss and damages quantification for solicitors, businesses, and insurers."
+        breadcrumbs={[{ label: "Home", href: "/" }, { label: "Services" }]}
       />
 
       <Section>
-        <p className="max-w-3xl text-lg text-body">
-          Sterling Forensic provides the full range of forensic accounting
-          services required in UK litigation, arbitration, and investigation
-          matters. From CPR Part 35 expert witness reports to business
-          valuations, shareholder fair value analysis, and quantification of loss
-          and damages, every service is delivered by a senior forensic
-          accountant with direct court experience in England and Wales.
-        </p>
+        <MediaSplit
+          src="/images/site/financial-analysis.webp"
+          alt="Hand-plotted financial trend chart with pens on a desk"
+        >
+          <p className="max-w-3xl text-lg text-body">
+            Sterling Forensic provides the full range of forensic accounting
+            services required in UK litigation, arbitration, and investigation
+            matters. From CPR Part 35 expert witness reports to business
+            valuations, shareholder fair value analysis, and quantification of
+            loss and damages, every service is delivered by a senior forensic
+            accountant with direct court experience.
+          </p>
+        </MediaSplit>
       </Section>
 
       <Section alt>
@@ -59,7 +62,9 @@ export default function ServicesPage() {
               key={area.title}
               className="rounded-md border border-border bg-white p-6 shadow-card"
             >
-              <h3 className="font-heading text-lg text-primary">{area.title}</h3>
+              <h3 className="font-heading text-lg text-primary">
+                {area.title}
+              </h3>
               <p className="mt-3 text-sm text-body">{area.description}</p>
               <Link
                 href={area.href}
@@ -118,7 +123,7 @@ export default function ServicesPage() {
             "Commercial litigation solicitors and barristers",
             "Family law solicitors",
             "Insurers and loss adjusters",
-            "Businesses facing disputes or investigations in England and Wales",
+            "Businesses facing disputes or investigations",
           ].map((audience) => (
             <div
               key={audience}

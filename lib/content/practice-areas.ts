@@ -22,14 +22,14 @@ export const practiceAreas: PracticeArea[] = [
       {
         heading: "Commercial Litigation Forensic Accounting",
         content: [
-          "Sterling Forensic provides expert witness and advisory forensic accounting services in commercial disputes across England and Wales. Our work covers breach of contract claims, shareholder disputes under s994 Companies Act, warranty and indemnity claims following M&A transactions, and general contractual loss quantification.",
+          "Sterling Forensic provides expert witness and advisory forensic accounting services in commercial disputes. Our work covers breach of contract claims, shareholder disputes under s994 Companies Act, warranty and indemnity claims following M&A transactions, and general contractual loss quantification.",
           "Every instruction is led by a senior forensic accountant with direct experience of commercial court proceedings. Our reports are written for judges and arbitrators, with clear methodology and transparent assumptions that withstand scrutiny under cross-examination.",
         ],
       },
       {
         heading: "Commercial Disputes and Loss Quantification",
         content: [
-          "Commercial disputes frequently turn on financial quantification: what loss was caused by the breach, what is the fair value of a shareholding, and whether the financial records support the claim. Sterling Forensic provides expert witness and advisory forensic accounting across the full range of commercial litigation in England and Wales.",
+          "Commercial disputes frequently turn on financial quantification: what loss was caused by the breach, what is the fair value of a shareholding, and whether the financial records support the claim. Sterling Forensic provides expert witness and advisory forensic accounting across the full range of commercial litigation.",
           "Our dispute work covers breach of contract claims, loss of profits and consequential loss, business interruption, M&A warranty and indemnity claims, supply agreement breaches, franchise termination, and general contractual damages quantification. Every instruction is led by a senior forensic accountant with direct experience of commercial court proceedings.",
         ],
       },
@@ -68,14 +68,14 @@ export const practiceAreas: PracticeArea[] = [
     title: "Shareholder Disputes",
     metaTitle: "Shareholder Dispute Expert Witness UK | Sterling Forensic",
     metaDescription:
-      "Forensic accounting for shareholder disputes in England and Wales: s994 fair value valuations, minority discount analysis, and expert witness evidence.",
+      "Forensic accounting for shareholder disputes: s994 fair value valuations, minority discount analysis, and expert witness evidence.",
     shortDescription:
       "Fair value valuations and expert witness evidence in shareholder oppression and unfair prejudice proceedings.",
     sections: [
       {
         heading: "Shareholder Dispute Forensic Accounting",
         content: [
-          "Shareholder disputes under s994 Companies Act 2006 frequently require independent forensic accounting evidence on fair value, maintainable earnings, and minority discount. Sterling Forensic provides party-appointed and Single Joint Expert valuations and loss quantification in shareholder oppression and unfair prejudice proceedings across England and Wales.",
+          "Shareholder disputes under s994 Companies Act 2006 frequently require independent forensic accounting evidence on fair value, maintainable earnings, and minority discount. Sterling Forensic provides party-appointed and Single Joint Expert valuations and loss quantification in shareholder oppression and unfair prejudice proceedings.",
           "Our shareholder dispute work addresses the financial questions that determine buy-out quantum: what is the fair value of the shareholding, should a minority discount apply, what are maintainable earnings, and what add-backs adjust reported profits to a fair basis.",
         ],
       },
@@ -86,7 +86,7 @@ export const practiceAreas: PracticeArea[] = [
       {
         heading: "Fair Value and Minority Discount",
         content: [
-          "Fair value in s994 proceedings is typically assessed without minority discount, reflecting the value of the shareholding as a proportion of the whole. The minority discount debate — whether and to what extent a discount applies — is a central issue in many shareholder disputes. Sterling Forensic provides transparent reasoning on discount methodology, supported by maintainable earnings analysis and sector-appropriate multiples.",
+          "Fair value in s994 proceedings is typically assessed without minority discount, reflecting the value of the shareholding as a proportion of the whole. The minority discount debate, namely whether and to what extent a discount applies, is a central issue in many shareholder disputes. Sterling Forensic provides transparent reasoning on discount methodology, supported by maintainable earnings analysis and sector-appropriate multiples.",
           "We accept instructions from claimant and respondent solicitors, and Single Joint Expert appointments where directed by the court.",
         ],
       },

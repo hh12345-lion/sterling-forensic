@@ -2,15 +2,19 @@ import Link from "next/link";
 import { PageHero } from "@/components/layout/PageHero";
 import { CTASection } from "@/components/ui/CTASection";
 import { JsonLd } from "@/components/ui/JsonLd";
+import { MediaSplit } from "@/components/ui/MediaSplit";
 import { Section } from "@/components/ui/Section";
-import { coreExpertiseAreas, ukPracticeContent } from "@/lib/content/site-content";
+import {
+  coreExpertiseAreas,
+  ukPracticeContent,
+} from "@/lib/content/site-content";
 import { createMetadata } from "@/lib/metadata";
 import { breadcrumbSchema, organizationSchema } from "@/lib/schema";
 
 export const metadata = createMetadata({
   title: "About Sterling Forensic | UK Boutique Forensic Accounting",
   description:
-    "Sterling Forensic is a specialist UK forensic accounting practice in England and Wales. Expert witness, disputes, valuations, shareholder disputes, and loss and damages quantification.",
+    "Sterling Forensic is a specialist UK forensic accounting practice. Expert witness, disputes, valuations, shareholder disputes, and loss and damages quantification.",
   path: "/about",
 });
 
@@ -27,31 +31,33 @@ export default function AboutPage() {
 
       <PageHero
         title="About Sterling Forensic"
-        subtitle="An independent United Kingdom forensic accounting practice serving solicitors, businesses, and insurers across England and Wales."
-        breadcrumbs={[
-          { label: "Home", href: "/" },
-          { label: "About" },
-        ]}
+        subtitle="An independent United Kingdom forensic accounting practice serving solicitors, businesses, and insurers."
+        breadcrumbs={[{ label: "Home", href: "/" }, { label: "About" }]}
       />
 
       <Section>
-        <h2 className="font-heading text-2xl text-primary md:text-3xl">
-          The Practice
-        </h2>
-        <div className="mt-6 max-w-3xl space-y-4 text-body">
-          <p>
-            Sterling Forensic is an independent forensic accounting practice
-            providing specialist expert witness and financial investigation
-            services to solicitors, barristers, businesses, and insurers across
-            England and Wales.
-          </p>
-          <p>
-            We were established on the principle that forensic accounting
-            instructions deserve direct senior involvement, from the initial
-            assessment of whether expert evidence is warranted to the delivery of
-            the report and any oral testimony that follows.
-          </p>
-        </div>
+        <MediaSplit
+          src="/images/site/case-review.webp"
+          alt="Two professionals reviewing working papers at a desk"
+        >
+          <h2 className="font-heading text-2xl text-primary md:text-3xl">
+            The Practice
+          </h2>
+          <div className="mt-6 max-w-3xl space-y-4 text-body">
+            <p>
+              Sterling Forensic is an independent forensic accounting practice
+              providing specialist expert witness and financial investigation
+              services to solicitors, barristers, businesses, and insurers
+              across England and Wales.
+            </p>
+            <p>
+              We were established on the principle that forensic accounting
+              instructions deserve direct senior involvement, from the initial
+              assessment of whether expert evidence is warranted to the delivery
+              of the report and any oral testimony that follows.
+            </p>
+          </div>
+        </MediaSplit>
       </Section>
 
       <Section alt>
@@ -61,8 +67,8 @@ export default function AboutPage() {
         <p className="mt-6 max-w-3xl text-body">
           Our practice is deliberately broad. We accept instructions across
           expert witness reporting, commercial disputes, shareholder disputes
-          under s994 Companies Act 2006, business and share valuations, loss
-          and damages quantification, fraud and financial crime, family financial
+          under s994 Companies Act 2006, business and share valuations, loss and
+          damages quantification, fraud and financial crime, family financial
           proceedings, personal injury, construction quantum, insolvency, and
           regulatory proceedings. This breadth gives us perspective that
           specialist-only practitioners sometimes lack. We understand how
@@ -101,9 +107,9 @@ export default function AboutPage() {
           Independence
         </h2>
         <p className="mt-6 max-w-3xl text-body">
-          Every Sterling Forensic report reflects our honest, independent view of
-          the financial issues. We work under CPR Part 35, FPR Part 25, or CrPR
-          Part 33 as appropriate, and the primary duty to the court shapes
+          Every Sterling Forensic report reflects our honest, independent view
+          of the financial issues. We work under CPR Part 35, FPR Part 25, or
+          CrPR Part 33 as appropriate, and the primary duty to the court shapes
           everything we write, regardless of which party has instructed us.
         </p>
       </Section>

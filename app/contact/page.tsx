@@ -9,7 +9,7 @@ import { breadcrumbSchema } from "@/lib/schema";
 export const metadata = createMetadata({
   title: "Contact Sterling Forensic | UK Forensic Accounting",
   description:
-    "Contact Sterling Forensic to discuss a forensic accounting instruction in England and Wales. Expert witness, disputes, valuations, and loss and damages quantification.",
+    "Contact Sterling Forensic to discuss a forensic accounting instruction. Expert witness, disputes, valuations, and loss and damages quantification.",
   path: "/contact",
 });
 
@@ -24,7 +24,7 @@ export default function ContactPage() {  return (
 
       <PageHero
         title="Contact Sterling Forensic"
-        subtitle="Send a brief enquiry. We aim to respond within one working day. England and Wales only."
+        subtitle="Send a brief enquiry. We aim to respond within one working day."
         breadcrumbs={[
           { label: "Home", href: "/" },
           { label: "Contact" },
@@ -49,7 +49,7 @@ export default function ContactPage() {  return (
                 {SITE_EMAIL}
               </a>
               <p className="mt-4 text-xs text-body/70">
-                England and Wales · United Kingdom practice only
+                United Kingdom practice only
               </p>
             </div>
           </aside>
