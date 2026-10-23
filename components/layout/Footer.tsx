@@ -49,8 +49,7 @@ export function Footer() {
               </p>
               <p className="mt-5 max-w-lg text-sm leading-relaxed text-white/75">
                 Independent forensic accounting and expert witness work for
-                solicitors, businesses, and insurers. United Kingdom practice
-                only.
+                solicitors, businesses, and insurers.
               </p>
               <a
                 href={`mailto:${SITE_EMAIL}`}

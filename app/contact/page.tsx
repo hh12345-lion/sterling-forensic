@@ -48,9 +48,6 @@ export default function ContactPage() {  return (
               >
                 {SITE_EMAIL}
               </a>
-              <p className="mt-4 text-xs text-body/70">
-                United Kingdom practice only
-              </p>
             </div>
           </aside>
         </div>

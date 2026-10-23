@@ -97,7 +97,7 @@ export const faqItems = [
   {
     question: "What courts and tribunals does Sterling Forensic work in?",
     answer:
-      "We provide expert evidence in the High Court, Technology and Construction Court (TCC), County Court, Family Court, Crown Court, and in arbitration and adjudication proceedings across England and Wales. Sterling Forensic is a United Kingdom practice and does not accept instructions for proceedings outside England and Wales.",
+      "We provide expert evidence in the High Court, Technology and Construction Court (TCC), County Court, Family Court, Crown Court, and in arbitration and adjudication proceedings across England and Wales.",
   },
   {
     question: "Does Sterling Forensic handle shareholder disputes?",
@@ -118,11 +118,6 @@ export const faqItems = [
     question: "How does Sterling Forensic quantify loss and damages?",
     answer:
       "We quantify loss and damages in commercial and contractual disputes by establishing a but-for baseline, applying appropriate loss of profits or consequential loss methodology, and preparing CPR Part 35 expert reports suitable for trial. Our work covers breach of contract, warranty claims, supply agreement breaches, and business interruption.",
-  },
-  {
-    question: "Does Sterling Forensic accept instructions outside the United Kingdom?",
-    answer:
-      "No. Sterling Forensic is a United Kingdom practice focused exclusively on matters in England and Wales. Our expert witness work follows UK court rules and our reports are prepared for proceedings in this jurisdiction.",
   },
   {
     question: "Does Sterling Forensic handle construction quantum disputes?",
