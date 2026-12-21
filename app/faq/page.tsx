@@ -8,7 +8,7 @@ import { createMetadata } from "@/lib/metadata";
 import { breadcrumbSchema, faqPageSchema } from "@/lib/schema";
 
 export const metadata = createMetadata({
-  title: "FAQ | Sterling Forensic UK",
+  title: "Forensic Accounting FAQ | Sterling Forensic",
   description:
     "Frequently asked questions about Sterling Forensic's forensic accounting and expert witness services.",
   path: "/faq",

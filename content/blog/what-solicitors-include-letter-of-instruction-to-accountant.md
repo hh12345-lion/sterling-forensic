@@ -1,4 +1,5 @@
 ---
+seoTitle: "What to Include in a Letter of Instruction"
 title: "What Solicitors Should Include in a Letter of Instruction to a Forensic Accountant"
 description: "A practical guide for solicitors on what to include in a letter of instruction to a forensic accountant: background, questions, records, scope, deadlines and deliverables."
 date: "2026-09-22"
@@ -9,7 +10,7 @@ imageAlt: "Professionals discussing documents and a tablet during a consultation
 
 A clear letter of instruction can help a forensic accountant understand the purpose of an engagement, the financial questions to be considered and the scope of the work. In disputes and other legal proceedings, well-defined instructions can also help establish which financial issues require analysis and what information may be relevant.
 
-The appropriate contents of a letter of instruction will depend on the circumstances of the matter. A commercial dispute involving a loss of profits claim may require different information from a shareholder dispute involving a business valuation. Solicitors considering the wider scope of [forensic accounting services](https://www.sterlingforensic.co.uk/services) may also need to identify which specific financial questions fall within the proposed engagement.
+The appropriate contents of a letter of instruction will depend on the circumstances of the matter. A commercial dispute involving a loss of profits claim may require different information from a shareholder dispute involving a business valuation. Solicitors considering the wider scope of [forensic accounting services](/services) may also need to identify which specific financial questions fall within the proposed engagement.
 
 This guide outlines information solicitors may wish to consider when instructing a forensic accountant.
 
@@ -68,7 +69,7 @@ Where a financial loss is being considered, the instructions may address questio
 
 ### Business Valuation
 
-For a [business valuation](https://www.sterlingforensic.co.uk/services/business-valuation) assignment, the instructions may identify:
+For a [business valuation](/services/business-valuation) assignment, the instructions may identify:
 
 - The business or business interest to be valued
 - The relevant valuation date
@@ -273,7 +274,7 @@ For solicitors, it can be useful to distinguish financial questions from dispute
 
 The instruction should ultimately be tailored to the particular matter and the role the forensic accountant is expected to perform.
 
-Where a solicitor is considering a forensic accounting instruction, further information can be obtained by [contacting Sterling Forensic](https://www.sterlingforensic.co.uk/contact).
+Where a solicitor is considering a forensic accounting instruction, further information can be obtained by [contacting Sterling Forensic](/contact).
 
 **Disclaimer:** This article provides general information only and is not legal or accounting advice. The appropriate scope and form of expert instructions will depend on the circumstances of the individual matter and any applicable procedural requirements.
 

@@ -1,4 +1,5 @@
 ---
+seoTitle: "Analysing Related-Party Transactions in Disputes"
 title: "How Forensic Accountants Analyse Related-Party Transactions in Commercial Disputes"
 description: "How forensic accountants analyse related-party transactions in commercial disputes: identifying connections, reviewing records, comparing terms, tracing payments and stating limitations."
 date: "2026-10-16"

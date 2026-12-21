@@ -109,7 +109,8 @@ export default function AboutPage() {
         <p className="mt-6 max-w-3xl text-body">
           Every Sterling Forensic report reflects our honest, independent view
           of the financial issues. We work under CPR Part 35, FPR Part 25, or
-          Criminal Procedure Rules Part 19 (previously cited here as "CrPR Part 33") as appropriate, and the primary duty to the court shapes
+          Criminal Procedure Rules Part 19 as appropriate, and the primary duty to the court shapes{" "}
+          {/* Previously cited "CrPR Part 33"; expert evidence is Part 19 of the Criminal Procedure Rules. */}
           everything we write, regardless of which party has instructed us.
         </p>
       </Section>

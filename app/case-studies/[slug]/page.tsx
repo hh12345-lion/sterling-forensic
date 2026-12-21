@@ -22,7 +22,8 @@ export async function generateMetadata({ params }: PageProps) {
   if (!study) return {};
 
   return createMetadata({
-    title: `${study.title} | Sterling Forensic Case Study`,
+    // Previously `${study.title} | Sterling Forensic Case Study` (cut mid-phrase in results).
+    title: study.metaTitle ?? study.title,
     description: study.background,
     path: `/case-studies/${slug}`,
   });
@@ -81,6 +82,15 @@ export default async function CaseStudyPage({ params }: PageProps) {
               <p className="mt-3 max-w-3xl text-body">{section.content}</p>
             </div>
           ))}
+          {/* Shared note: two case studies were thin (232–238 words). */}
+          <div>
+            <h2 className="font-heading text-xl text-primary">About this case study</h2>
+            <p className="mt-3 max-w-3xl text-body">
+              This summary describes the type of analysis involved in a matter of this kind. Every instruction is different:
+              the scope, the records available and the questions put to the expert shape the work, and the analysis follows
+              the facts and evidence of the particular case.
+            </p>
+          </div>
         </div>
       </Section>
 

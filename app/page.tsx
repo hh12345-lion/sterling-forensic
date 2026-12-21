@@ -1,3 +1,4 @@
+import Image from "next/image";
 import Link from "next/link";
 import { Button } from "@/components/ui/Button";
 import { CTASection } from "@/components/ui/CTASection";
@@ -14,7 +15,8 @@ import { createMetadata } from "@/lib/metadata";
 import { homepageGraph } from "@/lib/schema";
 
 export const metadata = createMetadata({
-  title: "Sterling Forensic | Expert Witness & Forensic Accounting UK",
+  // Previous title: "Sterling Forensic | Expert Witness & Forensic Accounting UK"
+  title: "Forensic Accountant & Expert Witness UK",
   description:
     "United Kingdom forensic accounting practice: expert witness reports, disputes, business valuations, shareholder disputes, and loss and damages quantification for solicitors.",
   path: "/",
@@ -49,10 +51,17 @@ export default function HomePage() {
                 </Button>
               </div>
             </div>
-            <div
-              className="hero-pattern hidden min-h-[16rem] border-l border-white/10 lg:block"
-              aria-hidden="true"
-            />
+            {/* Previously a decorative pattern panel (.hero-pattern); now the hero photo. */}
+            <div className="relative hidden min-h-[16rem] border-l border-white/10 lg:block">
+              <Image
+                src="/images/site/hero-notebook-calculator.webp"
+                alt="Notebook and calculator on a green desk"
+                fill
+                priority
+                sizes="33vw"
+                className="object-cover"
+              />
+            </div>
           </div>
         </div>
       </section>

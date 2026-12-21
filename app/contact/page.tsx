@@ -52,6 +52,23 @@ export default function ContactPage() {  return (
           </aside>
         </div>
       </Section>
+
+      {/* Added copy: the contact page was thin (136 words). */}
+      <Section alt>
+        <div className="max-w-3xl space-y-4">
+          <h2 className="font-heading text-2xl text-primary">What to include in an enquiry</h2>
+          <p className="text-body">
+            A short summary is enough for a first message: the type of dispute or matter, the parties involved, the court or
+            forum, and any deadlines for exchange of expert evidence or trial. Let us know whether you are considering a
+            party-appointed expert or a single joint expert, and roughly what period the analysis needs to cover.
+          </p>
+          <p className="text-body">
+            We use this to check for conflicts and to confirm whether the matter falls within our expertise before discussing
+            scope and fees. Please do not send client documents with a first enquiry; we will ask for the records the work
+            needs once the scope is agreed.
+          </p>
+        </div>
+      </Section>
     </>
   );
 }

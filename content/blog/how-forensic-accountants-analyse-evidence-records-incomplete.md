@@ -1,4 +1,5 @@
 ---
+seoTitle: "Analysing Financial Evidence When Records Are Incomplete"
 title: "How Forensic Accountants Analyse Financial Evidence When Records Are Incomplete"
 description: "How forensic accountants analyse financial evidence when records are incomplete: establishing gaps, using alternative sources, reconstructing figures, and documenting limitations."
 date: "2026-10-01"

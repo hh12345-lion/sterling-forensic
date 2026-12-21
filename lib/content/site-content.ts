@@ -1,6 +1,8 @@
 export type CaseStudy = {
   id: string;
   title: string;
+  /** Shorter title for search results; the headline is too long to fit. */
+  metaTitle?: string;
   category: string;
   background: string;
   instruction: string;
@@ -26,6 +28,7 @@ export const caseStudies: CaseStudy[] = [
     id: "construction-quantum",
     title:
       "Construction Contract Dispute: Overhead Recovery and Loss of Profit",
+    metaTitle: "Construction Dispute: Overhead and Loss of Profit",
     category: "Construction Quantum",
     background:
       "A specialist subcontractor disputed the final account on a major infrastructure project, claiming head office overhead recovery and loss of profit on the remaining works.",
@@ -39,6 +42,7 @@ export const caseStudies: CaseStudy[] = [
   {
     id: "fraud-investigation",
     title: "Corporate Fraud: Procurement Irregularities in a Multi-Site Business",
+    metaTitle: "Procurement Fraud in a Multi-Site Business",
     category: "Fraud Investigation",
     background:
       "A business with multiple retail locations suspected its procurement manager of systematically diverting funds to connected suppliers over a 4-year period.",
@@ -53,6 +57,7 @@ export const caseStudies: CaseStudy[] = [
     id: "family-proceedings",
     title:
       "Financial Remedy: Valuation and Income Analysis in a Multi-Entity Business",
+    metaTitle: "Financial Remedy: Valuing a Multi-Entity Business",
     category: "Family Proceedings",
     background:
       "Complex financial remedy proceedings involving a business owner with interests in several connected companies in the professional services sector.",
@@ -82,7 +87,8 @@ export const faqItems = [
   {
     question: "What is forensic accounting?",
     answer:
-      "Forensic accounting applies accounting, auditing, and investigative skills to disputes and investigations where financial evidence is required. Forensic accountants quantify loss, value businesses, investigate fraud, and provide expert witness evidence in court proceedings under CPR Part 35, FPR Part 25, or CrPR Part 33.",
+      // Previously cited "CrPR Part 33"; expert evidence is Part 19 of the Criminal Procedure Rules (Part 33 covers confiscation).
+      "Forensic accounting applies accounting, auditing, and investigative skills to disputes and investigations where financial evidence is required. Forensic accountants quantify loss, value businesses, investigate fraud, and provide expert witness evidence in court proceedings under CPR Part 35, FPR Part 25, or Criminal Procedure Rules Part 19.",
   },
   {
     question: "When should I instruct a forensic accountant?",
@@ -165,7 +171,8 @@ export const ukPracticeContent = {
   heading: "A United Kingdom Practice",
   paragraphs: [
     "Sterling Forensic is a United Kingdom forensic accounting practice. We accept instructions exclusively in matters governed by the law of England and Wales, and our expert witness reports are prepared for UK courts, tribunals, and arbitral proceedings seated in this jurisdiction.",
-    "Our work follows the Civil Procedure Rules (CPR Part 35), Family Procedure Rules (FPR Part 25), and Criminal Procedure Rules (CrPR Part 33). We provide evidence in the High Court, Technology and Construction Court, County Court, Family Court, Crown Court, and in adjudication and arbitration proceedings. We do not accept instructions for proceedings outside the United Kingdom.",
+    // Previously cited "CrPR Part 33"; expert evidence is Part 19 of the Criminal Procedure Rules (Part 33 covers confiscation).
+    "Our work follows the Civil Procedure Rules (CPR Part 35), Family Procedure Rules (FPR Part 25), and Criminal Procedure Rules (Part 19). We provide evidence in the High Court, Technology and Construction Court, County Court, Family Court, Crown Court, and in adjudication and arbitration proceedings. We do not accept instructions for proceedings outside the United Kingdom.",
   ],
 };
 
@@ -173,7 +180,8 @@ export const coreExpertiseAreas = [
   {
     title: "Expert Witness",
     description:
-      "CPR Part 35, FPR Part 25, and CrPR Part 33 compliant expert witness reports and oral evidence for civil, family, and criminal proceedings.",
+      // Previously cited "CrPR Part 33"; expert evidence is Part 19 of the Criminal Procedure Rules (Part 33 covers confiscation).
+      "CPR Part 35, FPR Part 25, and Criminal Procedure Rules Part 19 compliant expert witness reports and oral evidence for civil, family, and criminal proceedings.",
     href: "/services/expert-witness",
   },
   {
@@ -219,7 +227,8 @@ export const servicesOverview = [
   {
     title: "Expert Witness Reports",
     description:
-      "CPR Part 35, FPR Part 25, and CrPR Part 33 compliant expert witness reports for civil, family, and criminal proceedings.",
+      // Previously cited "CrPR Part 33"; expert evidence is Part 19 of the Criminal Procedure Rules (Part 33 covers confiscation).
+      "CPR Part 35, FPR Part 25, and Criminal Procedure Rules Part 19 compliant expert witness reports for civil, family, and criminal proceedings.",
     href: "/services/expert-witness",
     id: "expert-witness",
   },
@@ -340,7 +349,8 @@ export const howWeWorkSteps = [
     step: 5,
     title: "Report delivery",
     description:
-      "The final report is delivered in accordance with CPR Part 35, FPR Part 25, or CrPR Part 33 as appropriate.",
+      // Previously cited "CrPR Part 33"; expert evidence is Part 19 of the Criminal Procedure Rules (Part 33 covers confiscation).
+      "The final report is delivered in accordance with CPR Part 35, FPR Part 25, or Criminal Procedure Rules Part 19 as appropriate.",
   },
   {
     step: 6,
