@@ -25,9 +25,10 @@ const courtRules = [
       "In family proceedings, we comply with FPR Part 25 and the Practice Direction, providing independent expert evidence for financial remedy hearings.",
   },
   {
-    title: "CrPR Part 33",
+    // Previous title: "CrPR Part 33" (expert evidence is Part 19 of the Criminal Procedure Rules; Part 33 covers confiscation)
+    title: "Criminal Procedure Rules Part 19",
     content:
-      "In criminal proceedings, we comply with CrPR Part 33, providing expert evidence on financial matters where required by the court.",
+      "In criminal proceedings, we comply with Part 19 of the Criminal Procedure Rules, providing expert evidence on financial matters where required by the court.",
   },
 ];
 

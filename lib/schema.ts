@@ -188,7 +188,8 @@ export function servicesGraph() {
       slug: "expert-witness",
       name: "Expert Witness Reports",
       description:
-        "CPR Part 35, FPR Part 25, and CrPR Part 33 compliant expert witness reports for UK civil, family, and criminal proceedings.",
+        // Previously "...and CrPR Part 33 compliant..."; expert evidence is Part 19 of the Criminal Procedure Rules.
+        "CPR Part 35, FPR Part 25, and Criminal Procedure Rules Part 19 compliant expert witness reports for UK civil, family, and criminal proceedings.",
     },
     {
       slug: "business-valuation",
